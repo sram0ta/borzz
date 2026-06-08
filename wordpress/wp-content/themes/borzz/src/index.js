@@ -99,6 +99,22 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
+  document.querySelectorAll('.header__burger').forEach((burger) => {
+    const button = burger.querySelector('.header__burger__button');
+
+    if (!button) {
+      return;
+    }
+
+    button.setAttribute('aria-expanded', burger.classList.contains('active') ? 'true' : 'false');
+
+    button.addEventListener('click', () => {
+      const isActive = burger.classList.toggle('active');
+
+      button.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+    });
+  });
+
   document.querySelectorAll('.hero__content').forEach((gallery) => {
     const mainImages = Array.from(gallery.querySelectorAll('.hero__content__image img'));
     const thumbnails = Array.from(gallery.querySelectorAll('.hero__content__navigation__images__item'));
