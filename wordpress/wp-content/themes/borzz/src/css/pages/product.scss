@@ -1,0 +1,100 @@
+.product-card{
+    grid-column: span 3;
+    display: flex;
+    flex-direction: column;
+    gap: .8rem 0;
+
+    &:has(.product-card__link:hover){
+
+        .product-card__content::after{
+            opacity: 1;
+        }
+    }
+
+    &__content{
+        position: relative;
+        height: 27.7rem;
+        border: .05rem solid #212121;
+        background: #0B0B0B;
+        border-radius: .8rem;
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        overflow: hidden;
+
+        &::after{
+            pointer-events: none;
+            position: absolute;
+            content: '';
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(180deg, #0B0B0B 0%, #0B0B0B 20%, #232B1A 52.88%, #42522E 100%);
+            opacity: 0;
+            z-index: 0;
+            transition: .5s;
+        }
+
+        &__title{
+            margin: 1.6rem 0 0 1.6rem;
+            text-transform: uppercase;
+            z-index: 2;
+        }
+
+        &__inner{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: .2rem .2rem;
+            padding: .6rem .6rem 0 0;
+            max-width: 8.35rem;
+            z-index: 2;
+        }
+
+        &__image{
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        &__tag{
+            padding: 0 .6rem;
+            height: 2.4rem;
+            border-radius: .4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            &._green{
+                background-color: #5C7340;
+            }
+        }
+    }
+
+    &__link{
+        width: 100%;
+        height: 2.4rem;
+        padding: 0 .8rem 0 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #212121;
+        border-radius: .4rem;
+        box-sizing: border-box;
+        transition: .5s;
+
+        &:hover{
+            background-color: #5C7340;
+        }
+
+        svg{
+            width: 1.2rem;
+            height: 1.2rem;
+        }
+    }
+}

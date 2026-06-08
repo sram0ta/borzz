@@ -1,0 +1,9 @@
+<svg width="900" height="505" viewBox="0 0 900 505" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="505" fill="#20211F"/>
+  <rect x="72" y="86" width="756" height="333" rx="32" fill="#31342F"/>
+  <path d="M158 296L514 122L749 210L393 384L158 296Z" fill="#DDE0D7"/>
+  <path d="M393 384L749 210V260L393 434V384Z" fill="#9EA891"/>
+  <path d="M158 296L393 384V434L158 346V296Z" fill="#68735F"/>
+  <path d="M282 228L514 114L633 159L401 273L282 228Z" fill="#FAFAF6"/>
+  <text x="72" y="61" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="28" font-weight="700">KARNIZ P65 / 03</text>
+</svg>

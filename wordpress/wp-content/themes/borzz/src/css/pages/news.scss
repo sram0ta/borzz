@@ -1,0 +1,110 @@
+.news{
+
+    &__title{
+        grid-column: 7 / 12;
+    }
+
+    &__list{
+        grid-column: 1 / -1;
+        margin-top: 3.2rem;
+    }
+
+    &-item{
+        grid-column: span 4;
+        display: flex;
+        flex-direction: column;
+        gap: .8rem 0;
+
+        &__image{
+            width: 100%;
+            height: 26.65rem;
+            object-fit: cover;
+            object-position: center;
+            border-radius: .6rem;
+        }
+
+        &__description{
+            color: #B3B3B3;
+            text-transform: uppercase;  
+        }
+
+        &__link{
+            width: fit-content;
+            display: flex;
+            align-items: center;
+            gap: 0 .2rem;
+            transition: .5s;
+
+            &:hover{
+                opacity: .5;
+            }
+
+            svg{
+                width: 1.2rem;
+                height: 1.2rem;
+            }
+        }
+    }
+
+    &__line{
+        grid-column: 1 / -1;
+        display: flex;
+        flex-direction: column;
+        gap: 1.6rem 0;
+
+        &__item{
+            align-items: center;
+            padding-bottom: 1.6rem;
+            border-bottom: .05rem solid #232323;
+
+            &__title{
+                grid-column: 1 / 7;
+            }
+
+            &__description{
+                grid-column: 7 / 10;
+                color: #B3B3B3;
+                text-transform: uppercase;
+            }
+
+            &__link{
+                grid-column: 10 / -1;
+                justify-self: flex-end;
+                width: fit-content;
+                display: flex;
+                align-items: center;
+                gap: 0 .2rem;
+                transition: .5s;
+
+                &:hover{
+                    opacity: .5;
+                }
+
+                svg{
+                    width: 1.2rem;
+                    height: 1.2rem;
+                }
+            }
+        }
+    }
+
+    &-more{
+        grid-column: 1 / -1;
+        justify-self: center;
+        margin-top: 1.2rem;
+        width: 11.4rem;
+        height: 2.4rem;
+        padding: 0 0.8rem 0 1rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        background-color: #212121;
+        border-radius: 0.4rem;
+        box-sizing: border-box;
+        transition: 0.5s;
+
+        &:hover{
+            background-color: #2E2E2E;
+        }
+    }
+}

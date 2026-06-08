@@ -1,0 +1,69 @@
+.header-big{
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    &__inner{
+        display: flex;
+        align-items: flex-start;
+        gap: 0 8.6rem;
+    }
+
+    &__logo{
+        width: 30.4rem;
+        height: 6.3rem;
+        transition: .5s;
+
+        &:hover{
+            opacity: .5;
+        }
+
+        svg{
+            width: 100%;
+            height: 100%;
+        }
+    }
+
+    &__navigation{
+        display: flex;
+        flex-direction: column;
+        gap: .4rem 0;
+
+        &__item{
+            text-transform: uppercase;
+            width: fit-content;
+            transition: .5s;
+
+            &:hover{
+                color: #B3B3B3;
+            }
+        }
+    }
+
+    &__social{
+        display: flex;
+        align-items: center;
+        gap: 0 .4rem;
+
+        &__item{
+            width: 3rem;
+            height: 2.4rem;
+            border-radius: .4rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #2E2E2E;
+            backdrop-filter: blur(64px);
+            transition: .5s;
+
+            &:hover{
+                background-color: #212121;
+            }
+
+            svg{
+                width: 1.2rem;
+                height: 1.2rem;
+            }
+        }
+    }
+}
